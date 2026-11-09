@@ -1,0 +1,980 @@
+[
+  {
+    "embedding_index": 0,
+    "object_id": 0,
+    "yolo_prompt": "wall",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 1,
+    "object_id": 1,
+    "yolo_prompt": "floor",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 2,
+    "object_id": 2,
+    "yolo_prompt": "ceiling",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 3,
+    "object_id": 3,
+    "yolo_prompt": "door",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 4,
+    "object_id": 4,
+    "yolo_prompt": "window",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 5,
+    "object_id": 5,
+    "yolo_prompt": "doorframe",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 6,
+    "object_id": 6,
+    "yolo_prompt": "window frame",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 7,
+    "object_id": 7,
+    "yolo_prompt": "doorway",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 8,
+    "object_id": 8,
+    "yolo_prompt": "column",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 9,
+    "object_id": 9,
+    "yolo_prompt": "pillar",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 10,
+    "object_id": 10,
+    "yolo_prompt": "staircase",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 11,
+    "object_id": 11,
+    "yolo_prompt": "step",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 12,
+    "object_id": 12,
+    "yolo_prompt": "balcony railing",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 13,
+    "object_id": 13,
+    "yolo_prompt": "partition wall",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 14,
+    "object_id": 14,
+    "yolo_prompt": "room divider",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 15,
+    "object_id": 15,
+    "yolo_prompt": "fireplace",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 16,
+    "object_id": 16,
+    "yolo_prompt": "fireplace mantel",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 17,
+    "object_id": 17,
+    "yolo_prompt": "skirting board",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 18,
+    "object_id": 18,
+    "yolo_prompt": "cornice",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 19,
+    "object_id": 19,
+    "yolo_prompt": "beam",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 20,
+    "object_id": 20,
+    "yolo_prompt": "ledge",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 21,
+    "object_id": 21,
+    "yolo_prompt": "threshold",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 22,
+    "object_id": 22,
+    "yolo_prompt": "shower enclosure",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 23,
+    "object_id": 23,
+    "yolo_prompt": "bathroom stall",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 24,
+    "object_id": 24,
+    "yolo_prompt": "shower wall",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 25,
+    "object_id": 25,
+    "yolo_prompt": "kitchen island counter",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 26,
+    "object_id": 26,
+    "yolo_prompt": "kitchen backsplash",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 27,
+    "object_id": 27,
+    "yolo_prompt": "vent",
+    "semantic_group": "Interior Structure"
+  },
+  {
+    "embedding_index": 28,
+    "object_id": 28,
+    "yolo_prompt": "bed",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 29,
+    "object_id": 29,
+    "yolo_prompt": "sofa",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 30,
+    "object_id": 30,
+    "yolo_prompt": "couch",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 31,
+    "object_id": 31,
+    "yolo_prompt": "armchair",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 32,
+    "object_id": 32,
+    "yolo_prompt": "chair",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 33,
+    "object_id": 33,
+    "yolo_prompt": "dining chair",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 34,
+    "object_id": 34,
+    "yolo_prompt": "office chair",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 35,
+    "object_id": 35,
+    "yolo_prompt": "bench",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 36,
+    "object_id": 36,
+    "yolo_prompt": "stool",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 37,
+    "object_id": 37,
+    "yolo_prompt": "headboard",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 38,
+    "object_id": 38,
+    "yolo_prompt": "coffee table",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 39,
+    "object_id": 39,
+    "yolo_prompt": "dining table",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 40,
+    "object_id": 40,
+    "yolo_prompt": "side table",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 41,
+    "object_id": 41,
+    "yolo_prompt": "end table",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 42,
+    "object_id": 42,
+    "yolo_prompt": "desk",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 43,
+    "object_id": 43,
+    "yolo_prompt": "shelf",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 44,
+    "object_id": 44,
+    "yolo_prompt": "nightstand",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 45,
+    "object_id": 45,
+    "yolo_prompt": "dresser",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 46,
+    "object_id": 46,
+    "yolo_prompt": "vanity table",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 47,
+    "object_id": 47,
+    "yolo_prompt": "piano",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 48,
+    "object_id": 48,
+    "yolo_prompt": "bookcase",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 49,
+    "object_id": 49,
+    "yolo_prompt": "bookshelf",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 50,
+    "object_id": 50,
+    "yolo_prompt": "sofa-bed",
+    "semantic_group": "Furniture"
+  },
+  {
+    "embedding_index": 51,
+    "object_id": 51,
+    "yolo_prompt": "tv",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 52,
+    "object_id": 52,
+    "yolo_prompt": "monitor",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 53,
+    "object_id": 53,
+    "yolo_prompt": "computer tower",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 54,
+    "object_id": 54,
+    "yolo_prompt": "laptop",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 55,
+    "object_id": 55,
+    "yolo_prompt": "keyboard",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 56,
+    "object_id": 56,
+    "yolo_prompt": "mouse",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 57,
+    "object_id": 57,
+    "yolo_prompt": "printer",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 58,
+    "object_id": 58,
+    "yolo_prompt": "copier",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 59,
+    "object_id": 59,
+    "yolo_prompt": "projector",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 60,
+    "object_id": 60,
+    "yolo_prompt": "speaker",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 61,
+    "object_id": 61,
+    "yolo_prompt": "blu-ray player",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 62,
+    "object_id": 62,
+    "yolo_prompt": "game console",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 63,
+    "object_id": 63,
+    "yolo_prompt": "microwave",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 64,
+    "object_id": 64,
+    "yolo_prompt": "refrigerator",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 65,
+    "object_id": 65,
+    "yolo_prompt": "dishwasher",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 66,
+    "object_id": 66,
+    "yolo_prompt": "washing machine",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 67,
+    "object_id": 67,
+    "yolo_prompt": "dryer",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 68,
+    "object_id": 68,
+    "yolo_prompt": "coffee maker",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 69,
+    "object_id": 69,
+    "yolo_prompt": "kettle",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 70,
+    "object_id": 70,
+    "yolo_prompt": "toaster",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 71,
+    "object_id": 71,
+    "yolo_prompt": "fan",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 72,
+    "object_id": 72,
+    "yolo_prompt": "telephone",
+    "semantic_group": "Electronics"
+  },
+  {
+    "embedding_index": 73,
+    "object_id": 73,
+    "yolo_prompt": "whiteboard",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 74,
+    "object_id": 74,
+    "yolo_prompt": "picture",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 75,
+    "object_id": 75,
+    "yolo_prompt": "painting",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 76,
+    "object_id": 76,
+    "yolo_prompt": "poster",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 77,
+    "object_id": 77,
+    "yolo_prompt": "frame",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 78,
+    "object_id": 78,
+    "yolo_prompt": "mirror",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 79,
+    "object_id": 79,
+    "yolo_prompt": "flower",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 80,
+    "object_id": 80,
+    "yolo_prompt": "plant pot",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 81,
+    "object_id": 81,
+    "yolo_prompt": "clock",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 82,
+    "object_id": 82,
+    "yolo_prompt": "alarm clock",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 83,
+    "object_id": 83,
+    "yolo_prompt": "sculpture",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 84,
+    "object_id": 84,
+    "yolo_prompt": "statue",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 85,
+    "object_id": 85,
+    "yolo_prompt": "bottle",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 86,
+    "object_id": 86,
+    "yolo_prompt": "notebook",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 87,
+    "object_id": 87,
+    "yolo_prompt": "paper file",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 88,
+    "object_id": 88,
+    "yolo_prompt": "book",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 89,
+    "object_id": 89,
+    "yolo_prompt": "magazine",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 90,
+    "object_id": 90,
+    "yolo_prompt": "newspaper",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 91,
+    "object_id": 91,
+    "yolo_prompt": "pencil holder",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 92,
+    "object_id": 92,
+    "yolo_prompt": "vase",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 93,
+    "object_id": 93,
+    "yolo_prompt": "blackboard",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 94,
+    "object_id": 94,
+    "yolo_prompt": "bulletin board",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 95,
+    "object_id": 95,
+    "yolo_prompt": "calendar",
+    "semantic_group": "Decor & Office"
+  },
+  {
+    "embedding_index": 96,
+    "object_id": 96,
+    "yolo_prompt": "sink",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 97,
+    "object_id": 97,
+    "yolo_prompt": "faucet",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 98,
+    "object_id": 98,
+    "yolo_prompt": "stove",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 99,
+    "object_id": 99,
+    "yolo_prompt": "gas hob",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 100,
+    "object_id": 100,
+    "yolo_prompt": "oven",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 101,
+    "object_id": 101,
+    "yolo_prompt": "range hood",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 102,
+    "object_id": 102,
+    "yolo_prompt": "counter",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 103,
+    "object_id": 103,
+    "yolo_prompt": "cupboard",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 104,
+    "object_id": 104,
+    "yolo_prompt": "cutting board",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 105,
+    "object_id": 105,
+    "yolo_prompt": "pot",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 106,
+    "object_id": 106,
+    "yolo_prompt": "pan",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 107,
+    "object_id": 107,
+    "yolo_prompt": "bowl",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 108,
+    "object_id": 108,
+    "yolo_prompt": "plate",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 109,
+    "object_id": 109,
+    "yolo_prompt": "glass cup",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 110,
+    "object_id": 110,
+    "yolo_prompt": "mug",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 111,
+    "object_id": 111,
+    "yolo_prompt": "cutlery set",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 112,
+    "object_id": 112,
+    "yolo_prompt": "dish rack",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 113,
+    "object_id": 113,
+    "yolo_prompt": "trash bin",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 114,
+    "object_id": 114,
+    "yolo_prompt": "toilet",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 115,
+    "object_id": 115,
+    "yolo_prompt": "bathtub",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 116,
+    "object_id": 116,
+    "yolo_prompt": "bath tub faucet",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 117,
+    "object_id": 117,
+    "yolo_prompt": "towel rack",
+    "semantic_group": "Kitchen & Dining"
+  },
+  {
+    "embedding_index": 118,
+    "object_id": 118,
+    "yolo_prompt": "wardrobe",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 119,
+    "object_id": 119,
+    "yolo_prompt": "closet",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 120,
+    "object_id": 120,
+    "yolo_prompt": "closet door",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 121,
+    "object_id": 121,
+    "yolo_prompt": "cabinet",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 122,
+    "object_id": 122,
+    "yolo_prompt": "filing cabinet",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 123,
+    "object_id": 123,
+    "yolo_prompt": "storage shelf",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 124,
+    "object_id": 124,
+    "yolo_prompt": "open shelf",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 125,
+    "object_id": 125,
+    "yolo_prompt": "drawer",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 126,
+    "object_id": 126,
+    "yolo_prompt": "storage box",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 127,
+    "object_id": 127,
+    "yolo_prompt": "chest of drawers",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 128,
+    "object_id": 128,
+    "yolo_prompt": "shoe cabinet",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 129,
+    "object_id": 129,
+    "yolo_prompt": "linen cabinet",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 130,
+    "object_id": 130,
+    "yolo_prompt": "basket",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 131,
+    "object_id": 131,
+    "yolo_prompt": "storage basket",
+    "semantic_group": "Storage"
+  },
+  {
+    "embedding_index": 132,
+    "object_id": 132,
+    "yolo_prompt": "curtain",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 133,
+    "object_id": 133,
+    "yolo_prompt": "curtain drape",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 134,
+    "object_id": 134,
+    "yolo_prompt": "rug",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 135,
+    "object_id": 135,
+    "yolo_prompt": "throw pillow",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 136,
+    "object_id": 136,
+    "yolo_prompt": "carpet",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 137,
+    "object_id": 137,
+    "yolo_prompt": "pillow",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 138,
+    "object_id": 138,
+    "yolo_prompt": "cushion",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 139,
+    "object_id": 139,
+    "yolo_prompt": "bed sheet",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 140,
+    "object_id": 140,
+    "yolo_prompt": "duvet",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 141,
+    "object_id": 141,
+    "yolo_prompt": "quilt cover",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 142,
+    "object_id": 142,
+    "yolo_prompt": "towel",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 143,
+    "object_id": 143,
+    "yolo_prompt": "table cloth",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 144,
+    "object_id": 144,
+    "yolo_prompt": "napkin",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 145,
+    "object_id": 145,
+    "yolo_prompt": "blind curtain",
+    "semantic_group": "Textile"
+  },
+  {
+    "embedding_index": 146,
+    "object_id": 146,
+    "yolo_prompt": "ceiling lamp",
+    "semantic_group": "Lighting"
+  },
+  {
+    "embedding_index": 147,
+    "object_id": 147,
+    "yolo_prompt": "lamp",
+    "semantic_group": "Lighting"
+  },
+  {
+    "embedding_index": 148,
+    "object_id": 148,
+    "yolo_prompt": "table lamp",
+    "semantic_group": "Lighting"
+  },
+  {
+    "embedding_index": 149,
+    "object_id": 149,
+    "yolo_prompt": "lamp shade",
+    "semantic_group": "Lighting"
+  },
+  {
+    "embedding_index": 150,
+    "object_id": 150,
+    "yolo_prompt": "pendant light",
+    "semantic_group": "Lighting"
+  },
+  {
+    "embedding_index": 151,
+    "object_id": 151,
+    "yolo_prompt": "chandelier",
+    "semantic_group": "Lighting"
+  },
+  {
+    "embedding_index": 152,
+    "object_id": 152,
+    "yolo_prompt": "light bulb",
+    "semantic_group": "Lighting"
+  },
+  {
+    "embedding_index": 153,
+    "object_id": 153,
+    "yolo_prompt": "mountain",
+    "semantic_group": "LS-extra"
+  },
+  {
+    "embedding_index": 154,
+    "object_id": 154,
+    "yolo_prompt": "highway",
+    "semantic_group": "LS-extra"
+  },
+  {
+    "embedding_index": 155,
+    "object_id": 155,
+    "yolo_prompt": "tall building",
+    "semantic_group": "LS-extra"
+  },
+  {
+    "embedding_index": 156,
+    "object_id": 156,
+    "yolo_prompt": "tree",
+    "semantic_group": "LS-extra"
+  },
+  {
+    "embedding_index": 157,
+    "object_id": 157,
+    "yolo_prompt": "grass",
+    "semantic_group": "LS-extra"
+  },
+  {
+    "embedding_index": 158,
+    "object_id": 158,
+    "yolo_prompt": "sky",
+    "semantic_group": "LS-extra"
+  },
+  {
+    "embedding_index": 159,
+    "object_id": 159,
+    "yolo_prompt": "cloud",
+    "semantic_group": "LS-extra"
+  },
+  {
+    "embedding_index": 160,
+    "object_id": 160,
+    "yolo_prompt": "water",
+    "semantic_group": "LS-extra"
+  },
+  {
+    "embedding_index": 161,
+    "object_id": 161,
+    "yolo_prompt": "vehicle",
+    "semantic_group": "LS-extra"
+  },
+  {
+    "embedding_index": 162,
+    "object_id": 162,
+    "yolo_prompt": "bridge",
+    "semantic_group": "LS-extra"
+  }
+]
