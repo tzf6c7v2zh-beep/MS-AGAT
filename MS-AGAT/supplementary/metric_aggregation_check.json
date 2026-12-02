@@ -1,0 +1,11 @@
+{
+  "classes": 67,
+  "training_runs": 5,
+  "mean_before_table_rounding_percent": "94.64379075074626865671641791",
+  "mean_of_displayed_three_decimal_f1_percent": "94.64477611940298507462686567",
+  "table_1_macro_f1_mean_percent": "94.64",
+  "reported_sample_sd_percentage_points": "0.33",
+  "aggregation": "Equal-weight average over 67 classes and five runs; either averaging order gives the same mean.",
+  "sd_scope": "The reported across-run sample SD is retained; it cannot be recomputed from per-class means.",
+  "records": "Per-class means before table rounding are provided; complete per-run image-level predictions are not included."
+}

@@ -1,0 +1,85 @@
+{
+  "status": "Reported baseline experimental settings.",
+  "split_seed": 42,
+  "training_seeds": [
+    42,
+    123,
+    456,
+    789,
+    2021
+  ],
+  "same_training_samples_as_MS_AGAT": true,
+  "resize": "224x224 direct resize for training/validation/test",
+  "validation_test": "unaugmented original images",
+  "selection": "validation Top-1; tie-break lower validation cross-entropy",
+  "search_seed": 42,
+  "test_evaluations_per_final_run": 1,
+  "python": "3.10.14",
+  "torch": "2.3.1+cu121",
+  "batch_size": 16,
+  "max_epochs": 40,
+  "early_stopping_patience": 20,
+  "optimizer": "AdamW",
+  "loss": "CrossEntropyLoss",
+  "label_smoothing": 0.1,
+  "gradient_clip": 1.0,
+  "CLIP": {
+    "model": "ViT-B/16",
+    "source": "openai/CLIP",
+    "commit": "dcba3cb2e2827b402d2701e7e1c7d9fed8a20ef1",
+    "frozen_image_encoder": true,
+    "feature_l2_normalization": true,
+    "head": [
+      512,
+      67
+    ],
+    "trainable_parameters": 34371,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "lr_candidates": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "weight_decay_candidates": [
+      0.0001,
+      0.001
+    ],
+    "normalization": "official CLIP mean/std",
+    "schedule": "cosine annealing",
+    "warmup_epochs": 0,
+    "best_epochs": [
+      15,
+      18,
+      14,
+      17,
+      16
+    ]
+  },
+  "Swin": {
+    "model": "swin_tiny_patch4_window7_224",
+    "implementation": "timm==1.0.9",
+    "weight_source_reported": "microsoft/Swin-Transformer",
+    "weight_file_reported": "swin_tiny_patch4_window7_224.pth",
+    "pretraining": "ImageNet-1K",
+    "backbone_lr": 2e-05,
+    "head_lr": 0.0002,
+    "weight_decay": 0.05,
+    "backbone_lr_candidates": [
+      1e-05,
+      2e-05,
+      5e-05
+    ],
+    "head_lr_multiplier": 10,
+    "normalization": "ImageNet mean/std",
+    "schedule": "3-epoch warmup then cosine decay",
+    "best_epochs": [
+      29,
+      32,
+      27,
+      31,
+      30
+    ]
+  },
+  "weight_checksums": "not provided"
+}
