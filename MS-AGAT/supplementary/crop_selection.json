@@ -1,0 +1,55 @@
+{
+  "status": "Reported aggregate crop-selection counts; per-crop manual review records are not included.",
+  "cleanvision": "0.3.7",
+  "Pillow": "10.2.0",
+  "enabled": [
+    "low_information",
+    "Pillow decode integrity"
+  ],
+  "disabled": [
+    "blurry",
+    "dark",
+    "light",
+    "grayscale",
+    "duplicates",
+    "size anomalies"
+  ],
+  "manual_review": true,
+  "originals_all_retained": true,
+  "historical_threshold_override": "Not specified for the reported experiments. The current implementation uses the default threshold unless overridden.",
+  "datasets": {
+    "MIT67": {
+      "originals": 10934,
+      "generated_crops": 43736,
+      "quality_removed": 2187,
+      "semantic_candidates": 41549,
+      "retained_crops": 36300,
+      "semantic_removed": 5249,
+      "final_training_total": 47234,
+      "semantic_retention_pct": 87.36672362752412,
+      "overall_crop_retention_pct": 82.99798792756539
+    },
+    "LS15": {
+      "originals": 3139,
+      "generated_crops": 12556,
+      "quality_removed": 628,
+      "semantic_candidates": 11928,
+      "retained_crops": 10503,
+      "semantic_removed": 1425,
+      "final_training_total": 13642,
+      "semantic_retention_pct": 88.05331991951711,
+      "overall_crop_retention_pct": 83.64925135393437
+    },
+    "SUN397": {
+      "originals": 76127,
+      "generated_crops": 304508,
+      "quality_removed": 15227,
+      "semantic_candidates": 289281,
+      "retained_crops": 246930,
+      "semantic_removed": 42351,
+      "final_training_total": 323057,
+      "semantic_retention_pct": 85.35990956889668,
+      "overall_crop_retention_pct": 81.09146557725906
+    }
+  }
+}
